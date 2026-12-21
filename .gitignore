@@ -2,5 +2,7 @@ __pycache__/
 *.log
 .env
 venv/
+.venv/
 *.pyc
+*.db
 .DS_Store
